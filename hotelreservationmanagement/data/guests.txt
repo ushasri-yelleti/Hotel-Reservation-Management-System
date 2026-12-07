@@ -1,0 +1,7 @@
+G3739|usha|22|Female|6520430782|usha@gmail.com|mumbai
+G9922|sri|22|Female|8106790521|sri@gmail.com|delhi
+G1541|latha|50|Female|9406372198|latha@gmail.com|hyderabad
+G9415|teja|24|Male|8046279403|teja@gmail.com|mumbai
+G2812|poojitha|23|Female|8640375210|poojitha@gmail.com|vizag
+G3873|divyesh|20|Male|7610586103|divyesh@gmail.com|gurgaon
+G5376|sujith|19|Male|9318640372|sujith@gmail.com|noida

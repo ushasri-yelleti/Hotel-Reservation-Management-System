@@ -1,0 +1,26 @@
+GRAND PALACE HOTEL - RUN AND TEST
+
+1. Open a terminal in the hotelreservationmanagement project folder.
+2. Install the packages:
+   pip install -r requirements.txt
+3. Start the Streamlit application:
+   streamlit run app.py
+
+RUN THE ISOLATED ROADMAP TESTS
+
+From the same project folder, run:
+   python -m unittest discover -s tests -v
+
+The tests create temporary TXT files. They do not edit the project's data files.
+
+DATA FILES
+
+The application continues to store records in pipe-delimited TXT files under data/.
+Keep the data/ folder when moving or copying the project.
+
+NOTES
+
+- Step 7 (README/repository cleanup) was intentionally not included.
+- The existing sample TXT records have been preserved.
+- Older four-column bills.txt records remain readable. Their saved grand total is preserved;
+  older files did not store the original itemized invoice breakdown.
